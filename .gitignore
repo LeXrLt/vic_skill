@@ -7,8 +7,14 @@ __pycache__/
 # Output
 output/
 
+# Environment variables (contains DB credentials)
+.env
+
 # Cookies (contains session secrets)
 cookies.txt
+
+# Downloaded documents
+documents/
 
 # IDE
 .idea/
